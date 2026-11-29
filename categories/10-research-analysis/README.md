@@ -16,3 +16,4 @@ Included agents:
 - `scientific-literature-researcher` - Evidence-grounded synthesis of published research with quality weighting.
 - `search-specialist` - Search the codebase or external sources efficiently and report only the signal.
 - `trend-analyst` - Distill technology and adoption trends into practical implications.
+- `us-company-filings-researcher` - Gather primary-filing evidence on US private companies, 50-state property parcels, and corporate principals.
