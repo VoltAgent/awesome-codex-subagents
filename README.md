@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 176+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 177+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-176-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-177-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -346,7 +346,7 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>10. Research & Analysis</b> — Research, search, and analysis specialists (12 agents)</summary>
+<summary><b>10. Research & Analysis</b> — Research, search, and analysis specialists (13 agents)</summary>
 
 ### [10. Research & Analysis](categories/10-research-analysis/)
 
@@ -362,6 +362,7 @@ DevOps, cloud, and deployment specialists.
 - [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.toml) - Evidence-grounded research from published scientific studies
 - [**search-specialist**](categories/10-research-analysis/search-specialist.toml) - Advanced information retrieval expert
 - [**trend-analyst**](categories/10-research-analysis/trend-analyst.toml) - Emerging trends and forecasting expert
+- [**us-company-filings-researcher**](categories/10-research-analysis/us-company-filings-researcher.toml) - Cited US private company, property parcel, and public-filing researcher
 
 </details>
 
