@@ -23,5 +23,6 @@ Included agents:
 - `qa-expert` - Plan risk-based test strategy and coverage.
 - `reviewer` - Review changes for correctness, security, and missing tests.
 - `security-auditor` - Evaluate code and config for concrete security weaknesses.
+- `shipvet-preflight` - Run deterministic pre-deploy security, supply-chain, MCP config, OpenAPI, and copyleft license checks via shipvet MCP.
 - `test-automator` - Add or improve automated tests and harnesses.
 - `ui-ux-tester` - Exhaustive UI/UX flow testing with structured defect reporting.
