@@ -195,6 +195,7 @@ DevOps, cloud, and deployment specialists.
 - [**devops-engineer**](categories/03-infrastructure/devops-engineer.toml) - CI/CD and automation expert
 - [**devops-incident-responder**](categories/03-infrastructure/devops-incident-responder.toml) - DevOps incident management
 - [**docker-expert**](categories/03-infrastructure/docker-expert.toml) - Docker containerization and optimization expert
+- [**floo-deployment-engineer**](categories/03-infrastructure/floo-deployment-engineer.toml) - Floo deployment and operations specialist
 - [**incident-responder**](categories/03-infrastructure/incident-responder.toml) - System incident response expert
 - [**kubernetes-specialist**](categories/03-infrastructure/kubernetes-specialist.toml) - Container orchestration master
 - [**network-engineer**](categories/03-infrastructure/network-engineer.toml) - Network infrastructure specialist

@@ -11,6 +11,7 @@ Included agents:
 - `devops-engineer` - CI, deployment flow, and operational pipeline changes.
 - `devops-incident-responder` - Fast triage for delivery and automation incidents.
 - `docker-expert` - Dockerfiles, images, and container runtime issues.
+- `floo-deployment-engineer` - Building, deploying, and operating production apps on Floo via its MCP server and API.
 - `incident-responder` - Broad production incident triage and containment planning.
 - `kubernetes-specialist` - Cluster manifests, rollout safety, and workload debugging.
 - `network-engineer` - Connectivity, routing, load-balancing, and policy-path analysis.
