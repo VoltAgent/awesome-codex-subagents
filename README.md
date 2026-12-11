@@ -301,10 +301,11 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>08. Business & Product</b> — Product management and business analysis (17 agents)</summary>
+<summary><b>08. Business & Product</b> — Product management and business analysis (18 agents)</summary>
 
 ### [08. Business & Product](categories/08-business-product/)
 
+- [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.toml) - Answer Engine Optimization (AEO) and AI search visibility auditor
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.toml) - Product assumption risk and validation specialist
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.toml) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.toml) - Requirements specialist
