@@ -4,6 +4,7 @@ Support agents for requirements, UX, and engineering-adjacent writing tasks.
 
 Included agents:
 
+- `aeo-visibility-auditor` - Audit pages for Answer Engine Optimization (AEO), AI crawler access, and AI search citation readiness.
 - `assumption-mapping` - Surface and prioritize risky assumptions in product ideas before building.
 - `backlog-grooming` - Sprint-ready backlog refinement, estimation, and zombie-story cleanup.
 - `business-analyst` - Clarify requirements, constraints, and acceptance criteria.
