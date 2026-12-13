@@ -35,8 +35,8 @@ Common optional fields:
 
 - `model`
 - `model_reasoning_effort`
-- `sandbox_mode`
-- `mcp_servers`
+
+Set sandbox permissions, approval policy, and MCP servers in the parent session. Custom agent files do not override these settings.
 
 ## Authoring Quality Bar
 
@@ -58,8 +58,8 @@ Avoid:
 
 - Prefer `gpt-6.1-sol` for complex coding, implementation, security, architecture, critical review, and professional tasks requiring connected analysis or judgment.
 - Prefer `gpt-6-luna` for bounded search, extraction, drafting, routing, and lightweight synthesis.
-- Use `read-only` by default for review/research agents.
-- Use `workspace-write` only when the agent must implement changes.
+- Use the parent session’s `read-only` sandbox for review and research when no writes are needed.
+- Grant workspace writes in the parent session when the task requires edits. Keep the agent’s role and file scope explicit in `developer_instructions`.
 
 ## Validation Checklist (Before PR)
 

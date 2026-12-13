@@ -98,10 +98,7 @@ name = "subagent-name"
 description = "When this agent should be invoked"
 model = "gpt-6-luna"
 model_reasoning_effort = "medium"
-sandbox_mode = "read-only"
-
-[instructions]
-text = """
+developer_instructions = """
 You are a [role description and expertise areas]...
 
 [Agent-specific checklists, patterns, and guidelines]...
@@ -119,9 +116,9 @@ Each subagent includes a `model` field that automatically routes it to the right
 
 ### Sandbox Mode Philosophy
 
-Each subagent's `sandbox_mode` field controls filesystem access:
-- **Read-only agents** (reviewers, auditors): `sandbox_mode = "read-only"` - analyze without modifying
-- **Workspace-write agents** (developers, engineers): `sandbox_mode = "workspace-write"` - create and modify files
+The parent Codex session sets the sandbox, approval policy, and available MCP servers. Fields such as `sandbox_mode`, `approval_policy`, and `mcp_servers` in a subagent file do not override the parent session.
+
+Use `developer_instructions` to describe the agent’s intended scope, such as reviewing files without making edits. Set filesystem and network permissions in the parent session to enforce that scope. Configure and approve any required MCP server before starting the agent. [Codex subagent documentation](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
 
 
