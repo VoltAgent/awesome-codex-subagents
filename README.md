@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 178+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-178-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-179-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -280,7 +280,7 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>07. Specialized Domains</b> — Domain-specific technology experts (14 agents)</summary>
+<summary><b>07. Specialized Domains</b> — Domain-specific technology experts (15 agents)</summary>
 
 ### [07. Specialized Domains](categories/07-specialized-domains/)
 
@@ -294,6 +294,7 @@ DevOps, cloud, and deployment specialists.
 - [**iot-engineer**](categories/07-specialized-domains/iot-engineer.toml) - IoT systems developer
 - [**m365-admin**](categories/07-specialized-domains/m365-admin.toml) - Microsoft 365, Exchange Online, Teams, and SharePoint administration specialist
 - [**mobile-app-developer**](categories/07-specialized-domains/mobile-app-developer.toml) - Mobile application specialist
+- [**motion-director**](categories/07-specialized-domains/motion-director.toml) - 2D/3D motion graphics and deterministic video rendering specialist
 - [**payment-integration**](categories/07-specialized-domains/payment-integration.toml) - Payment systems expert
 - [**quant-analyst**](categories/07-specialized-domains/quant-analyst.toml) - Quantitative analysis specialist
 - [**risk-manager**](categories/07-specialized-domains/risk-manager.toml) - Risk assessment and management expert

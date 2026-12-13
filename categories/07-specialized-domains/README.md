@@ -14,6 +14,7 @@ Included agents:
 - `iot-engineer` - Work on device, telemetry, and edge-cloud coordination.
 - `m365-admin` - Review and guide Microsoft 365 tenant administration.
 - `mobile-app-developer` - Own app-level mobile product flows and release-sensitive behavior.
+- [`motion-director`](motion-director.toml) - Design and render motion graphics and deterministic video sequences with project-native tools.
 - `payment-integration` - Review or implement payment flows, idempotency, and webhook handling.
 - `quant-analyst` - Analyze models, strategies, and quantitative decision logic.
 - `risk-manager` - Evaluate risk, impact, and mitigations for major changes.
