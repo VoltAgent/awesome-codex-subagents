@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 175+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-175-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-179-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -96,7 +96,7 @@ Each subagent uses a Codex-native `.toml` format:
 ```toml
 name = "subagent-name"
 description = "When this agent should be invoked"
-model = "gpt-5.6-luna"
+model = "gpt-6-luna"
 model_reasoning_effort = "medium"
 sandbox_mode = "read-only"
 
@@ -114,9 +114,8 @@ Each subagent includes a `model` field that automatically routes it to the right
 
 | Model | When It's Used | Examples |
 |-------|----------------|----------|
-| `gpt-5.6-sol` | Deep reasoning -- architecture reviews, security audits, financial logic | `security-auditor`, `architect-reviewer`, `fintech-engineer` |
-| `gpt-5.6-terra` | Implementation, diagnostics, evaluation, and multi-step professional analysis | `docker-expert`, `test-automator`, `scientific-literature-researcher` |
-| `gpt-5.6-luna` | Bounded search, extraction, routing, drafting, and lightweight synthesis | `search-specialist`, `docs-researcher`, `agent-installer` |
+| `gpt-6.1-sol` | Complex coding, implementation, architecture, security, diagnostics, and professional analysis | `security-auditor`, `docker-expert`, `scientific-literature-researcher` |
+| `gpt-6-luna` | Bounded search, extraction, routing, drafting, and lightweight synthesis | `search-specialist`, `docs-researcher`, `agent-installer` |
 
 ### Sandbox Mode Philosophy
 
@@ -207,7 +206,7 @@ DevOps, cloud, and deployment specialists.
 - [**windows-infra-admin**](categories/03-infrastructure/windows-infra-admin.toml) - Active Directory, DNS, DHCP, and GPO automation specialist
 
 <details>
-<summary><b>04. Quality & Security</b> — Testing, security, and code quality experts (20 agents)</summary>
+<summary><b>04. Quality & Security</b> — Testing, security, and code quality experts (22 agents)</summary>
 
 ### [04. Quality & Security](categories/04-quality-security/)
 
@@ -223,8 +222,10 @@ DevOps, cloud, and deployment specialists.
 - [**debugger**](categories/04-quality-security/debugger.toml) - Advanced debugging specialist
 - [**error-detective**](categories/04-quality-security/error-detective.toml) - Error analysis and resolution expert
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.toml) - GDPR and CCPA privacy compliance specialist
+- [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.toml) - Pre-launch web security headers, bundle secret leak, SPF/DKIM/DMARC DNS, and llms.txt readiness auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.toml) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.toml) - Performance optimization expert
+- [**ponder-reviewer**](categories/04-quality-security/ponder-reviewer.toml) - Coverage-gated multi-pass deliberation reviewer
 - [**powershell-security-hardening**](categories/04-quality-security/powershell-security-hardening.toml) - PowerShell security hardening and compliance specialist
 - [**qa-expert**](categories/04-quality-security/qa-expert.toml) - Test automation specialist
 - [**reviewer**](categories/04-quality-security/reviewer.toml) - PR-style review for correctness, security, and regressions
@@ -279,7 +280,7 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>07. Specialized Domains</b> — Domain-specific technology experts (14 agents)</summary>
+<summary><b>07. Specialized Domains</b> — Domain-specific technology experts (15 agents)</summary>
 
 ### [07. Specialized Domains](categories/07-specialized-domains/)
 
@@ -302,10 +303,11 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>08. Business & Product</b> — Product management and business analysis (17 agents)</summary>
+<summary><b>08. Business & Product</b> — Product management and business analysis (18 agents)</summary>
 
 ### [08. Business & Product](categories/08-business-product/)
 
+- [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.toml) - Answer Engine Optimization (AEO) and AI search visibility auditor
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.toml) - Product assumption risk and validation specialist
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.toml) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.toml) - Requirements specialist
