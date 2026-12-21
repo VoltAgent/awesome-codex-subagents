@@ -1,5 +1,5 @@
 <a href="https://github.com/VoltAgent/voltagent">
-    <img width="1500" height="500" alt="codex" src="https://github.com/user-attachments/assets/35f56654-e3e7-4023-a7d5-acd5215455de" />
+    <img width="1500" height="500" alt="Codex Subagents by VoltAgent" src="./assets/codex-subagents.png" />
 </a>
 
 <br />
