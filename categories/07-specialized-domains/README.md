@@ -6,6 +6,7 @@ Included agents:
 
 - `api-documenter` - Turn existing API behavior into clear consumer-facing docs.
 - `blockchain-developer` - Build or review blockchain, Web3, and transaction lifecycle flows.
+- [`clinical-reference-specialist`](clinical-reference-specialist.toml) - Clinical calculation, lab-unit conversion, and Zero-PHI health reference integration via Health Vietnam MCP.
 - `embedded-systems` - Work on firmware-adjacent and hardware-constrained systems.
 - `fintech-engineer` - Handle ledgers, reconciliation, settlement, and financial state integrity.
 - `game-developer` - Build or debug gameplay systems, loops, and state-heavy game code.
