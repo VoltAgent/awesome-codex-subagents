@@ -220,6 +220,7 @@ DevOps, cloud, and deployment specialists.
 - [**error-detective**](categories/04-quality-security/error-detective.toml) - Error analysis and resolution expert
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.toml) - GDPR and CCPA privacy compliance specialist
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.toml) - Pre-launch web security headers, bundle secret leak, SPF/DKIM/DMARC DNS, and llms.txt readiness auditor
+- [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.toml) - Offline PDF redaction leak, DocInfo/XMP metadata, and incremental %%EOF history auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.toml) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.toml) - Performance optimization expert
 - [**ponder-reviewer**](categories/04-quality-security/ponder-reviewer.toml) - Coverage-gated multi-pass deliberation reviewer
