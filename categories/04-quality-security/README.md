@@ -17,6 +17,7 @@ Included agents:
 - `error-detective` - Analyze logs, stack traces, and error clusters quickly.
 - `gdpr-ccpa-compliance` - GDPR and CCPA/CPRA review of data flows, consent, and rights handling.
 - [`launch-readiness-auditor`](launch-readiness-auditor.toml) - Audit pre-launch HTTP security headers, exposed client-side bundle secrets, SPF/DKIM/DMARC DNS, and llms.txt readiness.
+- [`pdf-redaction-auditor`](pdf-redaction-auditor.toml) - Audit local PDFs offline for fake black-box overlay redactions, residual DocInfo/XMP metadata, incremental %%EOF saves, and hidden annotations/layers.
 - `penetration-tester` - Review realistic exploitability and attack paths.
 - `performance-engineer` - Investigate latency, throughput, and hot-path regressions.
 - `ponder-reviewer` - Run coverage-gated, multi-pass deliberative reviews across four perspectives before stopping.
