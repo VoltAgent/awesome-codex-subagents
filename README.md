@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 180+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -351,6 +351,7 @@ DevOps, cloud, and deployment specialists.
 ### [10. Research & Analysis](categories/10-research-analysis/)
 
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.toml) - A/B test interpretation and ship/no-ship decisions
+- `citation-integrity-auditor` - Verify academic DOIs, detect retracted papers, and audit BibTeX/LaTeX/Markdown citations for author and year drift.
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.toml) - Retention, cohort behavior, and activation-metric analysis
 - [**competitive-analyst**](categories/10-research-analysis/competitive-analyst.toml) - Competitive intelligence specialist
 - [**data-researcher**](categories/10-research-analysis/data-researcher.toml) - Data discovery and analysis expert
