@@ -219,6 +219,7 @@ DevOps, cloud, and deployment specialists.
 - [**debugger**](categories/04-quality-security/debugger.toml) - Advanced debugging specialist
 - [**error-detective**](categories/04-quality-security/error-detective.toml) - Error analysis and resolution expert
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.toml) - GDPR and CCPA privacy compliance specialist
+- [**jarbird-cost-auditor**](categories/04-quality-security/jarbird-cost-auditor.toml) - Read-only LLM API cost, prompt-cache break-even, protocol compatibility, and ZDR routing boundary auditor for OpenRouter and Jarbird
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.toml) - Pre-launch web security headers, bundle secret leak, SPF/DKIM/DMARC DNS, and llms.txt readiness auditor
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.toml) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.toml) - Performance optimization expert
