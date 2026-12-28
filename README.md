@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 180+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-179-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-180-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -397,6 +397,7 @@ DevOps, cloud, and deployment specialists.
 - [**ai-observability-engineer**](categories/13-llmops-evals-observability/ai-observability-engineer.toml) - AI-native traces, metrics, and logging specialist
 - [**eval-engineer**](categories/13-llmops-evals-observability/eval-engineer.toml) - Prompt, tool, and workflow evaluation specialist
 - [**hallucination-investigator**](categories/13-llmops-evals-observability/hallucination-investigator.toml) - Factuality and context-breakdown root-cause investigator
+- [**llm-cost-and-cache-auditor**](categories/13-llmops-evals-observability/llm-cost-and-cache-auditor.toml) - LLM API cost auditing, >272K context-cliff detection, prompt-cache breakeven math, and HTTP 400/429/529 error triage.
 - [**prompt-regression-tester**](categories/13-llmops-evals-observability/prompt-regression-tester.toml) - Regression-suite designer for AI behavior changes
 
 </details>
