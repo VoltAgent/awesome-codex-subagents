@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 180+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-179-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-180-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -141,6 +141,7 @@ Essential development subagents for everyday coding tasks.
 - [**graphql-architect**](categories/01-core-development/graphql-architect.toml) - GraphQL schema and federation expert
 - [**microservices-architect**](categories/01-core-development/microservices-architect.toml) - Distributed systems designer
 - [**mobile-developer**](categories/01-core-development/mobile-developer.toml) - Cross-platform mobile specialist
+- [**rattle-verifier**](categories/04-quality-security/rattle-verifier.toml) - Audit Rattle formal verification contracts, zero-axiom proof ledgers, and contract mutation strength.
 - [**ui-designer**](categories/01-core-development/ui-designer.toml) - Visual design and interaction specialist
 - [**ui-fixer**](categories/01-core-development/ui-fixer.toml) - Smallest safe patch for reproduced UI issues
 - [**websocket-engineer**](categories/01-core-development/websocket-engineer.toml) - Real-time communication specialist
