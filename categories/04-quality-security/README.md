@@ -23,6 +23,7 @@ Included agents:
 - `ponder-reviewer` - Run coverage-gated, multi-pass deliberative reviews across four perspectives before stopping.
 - `powershell-security-hardening` - Harden PowerShell automation and admin scripts.
 - `qa-expert` - Plan risk-based test strategy and coverage.
+- [`rattle-verifier`](rattle-verifier.toml) - Audit Rattle formal verification contracts, proof obligations, zero-axiom ledgers, and contract mutation strength.
 - `reviewer` - Review changes for correctness, security, and missing tests.
 - `security-auditor` - Evaluate code and config for concrete security weaknesses.
 - `test-automator` - Add or improve automated tests and harnesses.
