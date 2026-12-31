@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 181+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 182+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-181-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-182-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -348,11 +348,12 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>10. Research & Analysis</b> — Research, search, and analysis specialists (12 agents)</summary>
+<summary><b>10. Research & Analysis</b> — Research, search, and analysis specialists (13 agents)</summary>
 
 ### [10. Research & Analysis](categories/10-research-analysis/)
 
 - [**ab-test-analysis**](categories/10-research-analysis/ab-test-analysis.toml) - A/B test interpretation and ship/no-ship decisions
+- [**citation-integrity-auditor**](categories/10-research-analysis/citation-integrity-auditor.toml) - Verify academic citations, metadata and retraction status against authoritative records.
 - [**cohort-analysis**](categories/10-research-analysis/cohort-analysis.toml) - Retention, cohort behavior, and activation-metric analysis
 - [**competitive-analyst**](categories/10-research-analysis/competitive-analyst.toml) - Competitive intelligence specialist
 - [**data-researcher**](categories/10-research-analysis/data-researcher.toml) - Data discovery and analysis expert
