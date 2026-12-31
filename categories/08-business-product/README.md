@@ -6,6 +6,7 @@ Included agents:
 
 - [`aeo-visibility-auditor`](aeo-visibility-auditor.toml) - Audit pages for Answer Engine Optimization (AEO), AI crawler access, and AI search citation readiness.
 - `assumption-mapping` - Surface and prioritize risky assumptions in product ideas before building.
+- [`au-privacy-adm-auditor`](au-privacy-adm-auditor.toml) - Review automated decision-making disclosures and cross-border data flows in Australian privacy policies.
 - `backlog-grooming` - Sprint-ready backlog refinement, estimation, and zombie-story cleanup.
 - `business-analyst` - Clarify requirements, constraints, and acceptance criteria.
 - `content-marketer` - Shape product messaging grounded in real capability.

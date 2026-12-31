@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 179+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 181+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-179-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-181-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -203,7 +203,7 @@ DevOps, cloud, and deployment specialists.
 - [**windows-infra-admin**](categories/03-infrastructure/windows-infra-admin.toml) - Active Directory, DNS, DHCP, and GPO automation specialist
 
 <details>
-<summary><b>04. Quality & Security</b> — Testing, security, and code quality experts (22 agents)</summary>
+<summary><b>04. Quality & Security</b> — Testing, security, and code quality experts (23 agents)</summary>
 
 ### [04. Quality & Security](categories/04-quality-security/)
 
@@ -220,7 +220,7 @@ DevOps, cloud, and deployment specialists.
 - [**error-detective**](categories/04-quality-security/error-detective.toml) - Error analysis and resolution expert
 - [**gdpr-ccpa-compliance**](categories/04-quality-security/gdpr-ccpa-compliance.toml) - GDPR and CCPA privacy compliance specialist
 - [**launch-readiness-auditor**](categories/04-quality-security/launch-readiness-auditor.toml) - Pre-launch web security headers, bundle secret leak, SPF/DKIM/DMARC DNS, and llms.txt readiness auditor
-- [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.toml) - Offline PDF redaction leak, DocInfo/XMP metadata, and incremental %%EOF history auditor
+- [**pdf-redaction-auditor**](categories/04-quality-security/pdf-redaction-auditor.toml) - Audit local PDFs for surviving redacted content, hidden metadata and prior revisions before release.
 - [**penetration-tester**](categories/04-quality-security/penetration-tester.toml) - Ethical hacking specialist
 - [**performance-engineer**](categories/04-quality-security/performance-engineer.toml) - Performance optimization expert
 - [**ponder-reviewer**](categories/04-quality-security/ponder-reviewer.toml) - Coverage-gated multi-pass deliberation reviewer
@@ -301,12 +301,13 @@ DevOps, cloud, and deployment specialists.
 </details>
 
 <details>
-<summary><b>08. Business & Product</b> — Product management and business analysis (18 agents)</summary>
+<summary><b>08. Business & Product</b> — Product management and business analysis (19 agents)</summary>
 
 ### [08. Business & Product](categories/08-business-product/)
 
 - [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.toml) - Answer Engine Optimization (AEO) and AI search visibility auditor
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.toml) - Product assumption risk and validation specialist
+- [**au-privacy-adm-auditor**](categories/08-business-product/au-privacy-adm-auditor.toml) - Audit Australian automated decision-making disclosures and cross-border data flows against public privacy guidance and local evidence.
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.toml) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.toml) - Requirements specialist
 - [**content-marketer**](categories/08-business-product/content-marketer.toml) - Content marketing specialist
