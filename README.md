@@ -1,5 +1,5 @@
 <a href="https://github.com/VoltAgent/voltagent">
-    <img width="1500" height="500" alt="codex" src="https://github.com/user-attachments/assets/35f56654-e3e7-4023-a7d5-acd5215455de" />
+    <img width="1500" height="500" alt="Codex Subagents by VoltAgent" src="./assets/codex-subagents.png" />
 </a>
 
 <br />
@@ -306,7 +306,7 @@ DevOps, cloud, and deployment specialists.
 
 - [**aeo-visibility-auditor**](categories/08-business-product/aeo-visibility-auditor.toml) - Answer Engine Optimization (AEO) and AI search visibility auditor
 - [**assumption-mapping**](categories/08-business-product/assumption-mapping.toml) - Product assumption risk and validation specialist
-- [**au-privacy-adm-auditor**](categories/08-business-product/au-privacy-adm-auditor.toml) - Australian Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, and ATO ABN/GST compliance auditor
+- [**au-privacy-adm-auditor**](categories/08-business-product/au-privacy-adm-auditor.toml) - Audit Australian automated decision-making disclosures and cross-border data flows against public privacy guidance and local evidence.
 - [**backlog-grooming**](categories/08-business-product/backlog-grooming.toml) - Agile backlog refinement specialist
 - [**business-analyst**](categories/08-business-product/business-analyst.toml) - Requirements specialist
 - [**content-marketer**](categories/08-business-product/content-marketer.toml) - Content marketing specialist
