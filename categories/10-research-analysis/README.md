@@ -5,6 +5,7 @@ Read-heavy research agents for searching, validating, comparing, and synthesizin
 Included agents:
 
 - `ab-test-analysis` - Interpret A/B test results and make principled ship/no-ship decisions.
+- [`citation-integrity-auditor`](citation-integrity-auditor.toml) - Audit citation metadata, retraction status and unresolved references with explicit privacy boundaries.
 - `cohort-analysis` - Diagnose retention curves, cohort behavior, and activation metrics.
 - `competitive-analyst` - Compare products, tools, or implementation approaches.
 - `data-researcher` - Gather and synthesize evidence around datasets and metrics.
