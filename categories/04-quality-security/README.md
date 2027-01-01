@@ -25,5 +25,6 @@ Included agents:
 - `qa-expert` - Plan risk-based test strategy and coverage.
 - `reviewer` - Review changes for correctness, security, and missing tests.
 - `security-auditor` - Evaluate code and config for concrete security weaknesses.
+- [`spec-adversarial-reviewer`](spec-adversarial-reviewer.toml) - Run falsification-first adversarial reviews of completed changes against spec cards, ADRs, and guardrails with binary APPROVE/REJECT verdicts.
 - `test-automator` - Add or improve automated tests and harnesses.
 - `ui-ux-tester` - Exhaustive UI/UX flow testing with structured defect reporting.
