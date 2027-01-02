@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 182+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 183+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-182-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-183-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -212,6 +212,7 @@ DevOps, cloud, and deployment specialists.
 - [**anti-ui-slop-reviewer**](categories/04-quality-security/anti-ui-slop-reviewer.toml) - Product-specific UI finish-gate reviewer
 - [**ai-writing-auditor**](categories/04-quality-security/ai-writing-auditor.toml) - AI writing pattern auditor and rewriter
 - [**architect-reviewer**](categories/04-quality-security/architect-reviewer.toml) - Architecture review specialist
+- [`ard-a2a-discovery-auditor`](categories/04-quality-security/ard-a2a-discovery-auditor.toml) - Audit ARD 1.0, W3C did:web, A2A v0.3 JSON-RPC, zero-auth MCP boundaries, and clean llms.txt
 - [**browser-debugger**](categories/04-quality-security/browser-debugger.toml) - Browser-based reproduction and client-side debugging
 - [**chaos-engineer**](categories/04-quality-security/chaos-engineer.toml) - System resilience testing expert
 - [**code-reviewer**](categories/04-quality-security/code-reviewer.toml) - Code quality guardian

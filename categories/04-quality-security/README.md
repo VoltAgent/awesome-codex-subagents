@@ -9,6 +9,7 @@ Included agents:
 - `anti-ui-slop-reviewer` - Review interfaces for generic AI patterns and product-specific finish-gate failures.
 - `ai-writing-auditor` - Detect AI writing patterns in prose and rewrite to sound human.
 - `architect-reviewer` - Review architectural coherence and long-term maintainability risk.
+- [`ard-a2a-discovery-auditor`](ard-a2a-discovery-auditor.toml) - Audit IETF DAWN ARD 1.0, W3C did:web, A2A v0.3 JSON-RPC (-32001), zero-auth MCP boundaries, and clean llms.txt.
 - `chaos-engineer` - Analyze resilience and failure-mode handling under degraded conditions.
 - `code-reviewer` - Review maintainability and risky implementation choices.
 - `browser-debugger` - Reproduce browser issues and collect concrete evidence.
