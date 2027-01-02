@@ -6,7 +6,7 @@
 <br />
 
 <div align="center">
-    <strong>The awesome collection of 182+ Codex subagents across 13 categories.</strong>
+    <strong>The awesome collection of 183+ Codex subagents across 13 categories.</strong>
     <br />
     <br />
 </div>
@@ -15,7 +15,7 @@
 <div align="center">
     
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-182-blue?style=classic)
+![Subagent Count](https://img.shields.io/badge/subagents-183-blue?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-codex-subagents?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-codex-subagents)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 [![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)
@@ -194,6 +194,7 @@ DevOps, cloud, and deployment specialists.
 - [**docker-expert**](categories/03-infrastructure/docker-expert.toml) - Docker containerization and optimization expert
 - [**incident-responder**](categories/03-infrastructure/incident-responder.toml) - System incident response expert
 - [**kubernetes-specialist**](categories/03-infrastructure/kubernetes-specialist.toml) - Container orchestration master
+- [**microvm-sandbox-runner**](categories/03-infrastructure/microvm-sandbox-runner.toml) - Isolated Linux microVM execution, checkpoint/fork branching, and teardown specialist
 - [**network-engineer**](categories/03-infrastructure/network-engineer.toml) - Network infrastructure specialist
 - [**platform-engineer**](categories/03-infrastructure/platform-engineer.toml) - Platform architecture expert
 - [**security-engineer**](categories/03-infrastructure/security-engineer.toml) - Infrastructure security specialist
